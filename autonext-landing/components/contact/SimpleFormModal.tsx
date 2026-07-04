@@ -38,7 +38,7 @@ export default function SimpleFormModal({ isOpen, onClose }: SimpleFormModalProp
                 <div className="px-8 pt-6 pb-4 bg-zinc-50 border-b">
                     <p className="text-sm text-zinc-600 leading-relaxed">
                         Заявка чтобы просто получить консультацию и обратную связь по задуманному вами проекту.
-                        Напишите в свободной форме какой проект вас интересует и укажите ваш email — мы ответим вам в течение дня.
+                        Напишите в свободной форме свою задумку и укажите ваш email — мы ответим вам в течение дня.
                     </p>
                 </div>
 

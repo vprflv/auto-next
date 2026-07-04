@@ -1,4 +1,4 @@
-import { Zap, Search, Users, Award } from 'lucide-react';
+import {Zap, Search, Users, Award, CheckCircle, CreditCard} from 'lucide-react';
 
 export const benefits = [
     {
@@ -8,8 +8,8 @@ export const benefits = [
     },
     {
         icon: Search,
-        title: "Умный каталог",
-        desc: "Фильтры по марке, модели, VIN, OEM. Удобный подбор запчастей — как вы привыкли работать."
+        title: "Умный поиск",
+        desc: "Мгновенный подбор по марке, модели, VIN, OEM и кроссам."
     },
     {
         icon: Users,
@@ -17,8 +17,8 @@ export const benefits = [
         desc: "Личный кабинет, цены для оптовиков, индивидуальные скидки, интеграция с CRM."
     },
     {
-        icon: Award,
-        title: "Специализация на авто",
-        desc: "Глубокое понимание ниши: поставщики, остатки, логистика, сезонность."
-    }
+        icon: CreditCard,
+        title: "Работаем без предоплаты",
+        desc: "Вы платите только за готовый и утверждённый сайт. Никаких рисков для вас."
+    },
 ];

@@ -9,10 +9,10 @@ export default function Benefits() {
             <div className="max-w-6xl mx-auto px-6">
                 <div className="text-center mb-16">
                     <h2 className="text-4xl font-bold tracking-tight mb-4 text-[#0a2052]">
-                        Почему магазины выбирают нас
+                        Почему выбирают нас
                     </h2>
                     <p className="text-xl text-zinc-700">
-                        Мы не универсальная студия. Делаем только сайты и магазины для автозапчастей.
+                        Оплата только после сдачи готового проекта. Вы ничем не рискуете.
                     </p>
                 </div>
 
